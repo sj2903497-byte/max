@@ -1,0 +1,8 @@
+
+pyTelegramBotAPI
+psutil
+requests
+Flask
+qrcode[pil]
+Pillow
+cryptography
